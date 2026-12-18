@@ -58,3 +58,13 @@ TODO: вычеркивать или помечать что уже выполн�
 -30.10.2026 побывал в ЦОДе, нереальный опыт
 
 -31.10.2026 Разгреб зависмимости кэша FBl-2core
+
+## 18.12.2026 — MAGOS: self-extending modular hardware platform (research idea)
+
+- A common discovery and onboarding protocol lets new devices announce their identity, version and management endpoint; authenticated encrypted communication retrieves a signed, machine-readable descriptor, README, API schema, capabilities, permissions and test vectors.
+- An integration agent selects native support, a host-side adapter, an authorized module firmware update, a host extension, or custom firmware for explicitly supported programmable hardware. Legacy compatibility is preserved where feasible.
+- Generated adapters and firmware are staged, reproducibly built, tested in a sandbox or on a bench, versioned and deployed only through a trusted authorization policy with health checks and recovery/rollback. Device-supplied descriptions and code are untrusted inputs; private keys remain local.
+- Independent safety controls remain outside AI authority; safety-critical controllers and medical devices are excluded from autonomous modification. Initial experiments use isolated, non-worn, non-critical electronic modules.
+- Candidate building blocks: Linux/NixOS, ESP32, versioned manifests, authenticated management channels, systemd services and firmware recovery. The platform may later support modular robotics and wearable systems.
+
+Status: concept / research backlog. First milestone to be selected; existing roadmap priorities unchanged. No implementation or tests claimed.
