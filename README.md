@@ -68,3 +68,8 @@ TODO: вычеркивать или помечать что уже выполн�
 - Candidate building blocks: Linux/NixOS, ESP32, versioned manifests, authenticated management channels, systemd services and firmware recovery. The platform may later support modular robotics and wearable systems.
 
 Status: concept / research backlog. First milestone to be selected; existing roadmap priorities unchanged. No implementation or tests claimed.
+
+
+### 18.12.2026 — MAGOS — first milestone: Cyberdeck
+
+First target selected: a portable modular computer (cyberdeck) as the initial MAGOS host and development/test platform. Proposed scope: a Linux host, independent programmable peripheral modules, authenticated discovery, machine-readable descriptors, adapter generation and controlled firmware updates with recovery. Start with non-critical bench peripherals; exact hardware, form factor, budget, schedule and MVP acceptance criteria remain open. No implementation or tests claimed; existing project-wide priorities unchanged.
